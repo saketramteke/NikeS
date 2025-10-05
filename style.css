@@ -1,0 +1,201 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(0, 0, 0, 0.8);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: #f9c846;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  color: #f9c846;
+}
+
+.shop-btn {
+  background: #f9c846;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.shop-btn:hover {
+  background: #fff;
+  color: #000;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px;
+  background: linear-gradient(120deg, #111, #222);
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+}
+
+.hero-text span {
+  color: #f9c846;
+}
+
+.hero-text p {
+  margin-top: 15px;
+  color: #ccc;
+  width: 80%;
+}
+
+.cta-btn {
+  margin-top: 20px;
+  background: #f9c846;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background: #fff;
+  color: #000;
+}
+
+.hero-image img {
+  width: 450px;
+  transition: transform 0.5s;
+}
+
+.hero-image img:hover {
+  transform: scale(1.05);
+}
+
+.collection {
+  text-align: center;
+  padding: 80px 40px;
+  background: #111;
+}
+
+.collection h2 {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: #f9c846;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #222;
+  border-radius: 20px;
+  padding: 20px;
+  width: 300px;
+  transition: 0.4s;
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 15px #f9c846;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+.card h3 {
+  margin: 20px 0 10px;
+}
+
+.buy-btn {
+  background: #f9c846;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buy-btn:hover {
+  background: #fff;
+  color: #000;
+}
+
+.about {
+  text-align: center;
+  padding: 60px 100px;
+  background: linear-gradient(120deg, #000, #111);
+}
+
+.about h2 {
+  color: #f9c846;
+  margin-bottom: 20px;
+}
+
+.about p {
+  color: #ccc;
+  font-size: 18px;
+}
+
+footer {
+  background: #000;
+  text-align: center;
+  padding: 30px;
+  border-top: 1px solid #222;
+}
+
+footer h2 {
+  color: #f9c846;
+  margin-bottom: 10px;
+}
